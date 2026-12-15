@@ -21,3 +21,4 @@ html[data-theme="light"]{color-scheme:light}html[data-theme="dark"]{color-scheme
 .detail{padding-bottom:0}.benefits p,.facts-section .facts p{margin:0}
 @media(min-width:701px){.detail{margin-bottom:-56px}}
 section.detail{margin-bottom:0;padding-bottom:0}
+.harmony-cutout{filter:drop-shadow(0 9px 12px rgba(53,36,28,.18))}.benefits p,.facts p{display:flex;align-items:center;min-height:56px;margin:0;padding:8px 18px}

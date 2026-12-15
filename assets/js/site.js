@@ -26,6 +26,7 @@ function selectProduct(index) {
   document.documentElement.style.setProperty('--accent', index ? 'var(--sabr-lavender)' : 'var(--sabr-harmony)');
   const name = index ? 'Lavender' : 'Harmony';
   const stem = index ? 'lavender-bar' : 'harmony-bar';
+  photo.classList.toggle('harmony-cutout', index === 0);
   setPhoto(`assets/img/${stem}-1200.png`, `${name} soap bar`);
   fadeTimer = window.setTimeout(() => gallery.classList.remove('changing'), 200);
 }
