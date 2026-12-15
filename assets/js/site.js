@@ -4,20 +4,15 @@ const tabs = [...document.querySelectorAll('[role="tab"]')];
 const panels = [...document.querySelectorAll('[role="tabpanel"]')];
 const gallery = document.querySelector('.detailgrid');
 const photo = document.querySelector('#mainphoto');
-const avif = document.querySelector('#photo-avif');
-const webp = document.querySelector('#photo-webp');
-const thumbs = [...document.querySelectorAll('.thumbs button')];
 let fadeTimer;
 
 function setPhoto(src, alt) {
   const file = src.split("/").pop();
-  const stem = file.replace(/-(?:800|1200)\.(?:jpg|webp|avif)$/, "");
-  photo.src = `assets/img/${stem}-1200.jpg`;
+  const stem = file.replace(/-(?:800|1200)\.(?:png|jpg|webp|avif)$/, "");
+  photo.src = `assets/img/${stem}-1200.png`;
   photo.alt = alt;
-  photo.srcset = `assets/img/${stem}-800.jpg 800w, assets/img/${stem}-1200.jpg 1200w`;
+  photo.srcset = `assets/img/${stem}-800.png 800w, assets/img/${stem}-1200.png 1200w`;
   photo.sizes = "(max-width: 700px) 90vw, 58vw";
-  avif.srcset = `assets/img/${stem}-1200.avif`;
-  webp.srcset = `assets/img/${stem}-1200.webp`;
 }
 
 function selectProduct(index) {
@@ -31,14 +26,7 @@ function selectProduct(index) {
   document.documentElement.style.setProperty('--accent', index ? 'var(--sabr-lavender)' : 'var(--sabr-harmony)');
   const name = index ? 'Lavender' : 'Harmony';
   const stem = index ? 'lavender-bar' : 'harmony-bar';
-  setPhoto(`assets/img/${stem}-1200.jpg`, `${name} soap bar`);
-  thumbs.forEach((button, i) => {
-    const img = button.querySelector('img');
-    const source = i === 0 ? `${stem}-800.jpg` : 'exfoliating-bar-800.jpg';
-    button.dataset.image = `assets/img/${source}`;
-    button.setAttribute('aria-label', i === 0 ? `View ${name} soap bar` : 'View alternate soap bar photo');
-    img.src = `assets/img/${source}`;
-  });
+  setPhoto(`assets/img/${stem}-1200.png`, `${name} soap bar`);
   fadeTimer = window.setTimeout(() => gallery.classList.remove('changing'), 200);
 }
 
@@ -73,7 +61,6 @@ tabs.forEach((tab, index) => {
 document.querySelectorAll('[data-select]').forEach(link => {
   link.addEventListener('click', () => selectProduct(link.dataset.select === 'lavender' ? 1 : 0));
 });
-thumbs.forEach(button => button.addEventListener('click', () => setPhoto(button.dataset.image, button.getAttribute('aria-label').replace(/^View /, ""))));
 const header = document.querySelector('.head');
 const updateHeader = () => header.classList.toggle('scrolled', window.scrollY > 40);
 window.addEventListener('scroll', updateHeader, { passive: true });
