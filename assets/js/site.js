@@ -23,7 +23,7 @@ function selectProduct(index) {
   panels.forEach((panel, i) => { panel.hidden = i !== index; });
   document.documentElement.style.setProperty('--accent', index ? 'var(--sabr-lavender)' : 'var(--sabr-harmony)');
   const name = index ? 'Lavender' : 'Harmony';
-  const photoSource = index ? 'assets/img/lavender-square.jpg' : 'assets/img/harmony-square.jpg';
+  const photoSource = index ? 'assets/img/Lavender%20soap%20bar.jpeg' : 'assets/img/harmony-4x3.jpg';
   setPhoto(photoSource, `${name} soap bar`);
   fadeTimer = window.setTimeout(() => gallery.classList.remove('changing'), 200);
 }
