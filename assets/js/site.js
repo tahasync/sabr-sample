@@ -7,12 +7,10 @@ const photo = document.querySelector('#mainphoto');
 let fadeTimer;
 
 function setPhoto(src, alt) {
-  const file = src.split("/").pop();
-  const stem = file.replace(/-(?:800|1200)\.(?:png|jpg|webp|avif)$/, "");
-  photo.src = `assets/img/${stem}-1200.png`;
+  photo.src = src;
   photo.alt = alt;
-  photo.srcset = `assets/img/${stem}-800.png 800w, assets/img/${stem}-1200.png 1200w`;
-  photo.sizes = "(max-width: 700px) 90vw, 58vw";
+  photo.removeAttribute('srcset');
+  photo.removeAttribute('sizes');
 }
 
 function selectProduct(index) {
@@ -25,9 +23,8 @@ function selectProduct(index) {
   panels.forEach((panel, i) => { panel.hidden = i !== index; });
   document.documentElement.style.setProperty('--accent', index ? 'var(--sabr-lavender)' : 'var(--sabr-harmony)');
   const name = index ? 'Lavender' : 'Harmony';
-  const stem = index ? 'lavender-bar' : 'harmony-bar';
-  photo.classList.toggle('harmony-cutout', index === 0);
-  setPhoto(`assets/img/${stem}-1200.png`, `${name} soap bar`);
+  const photoSource = index ? 'assets/img/Lavender%20soap%20bar.jpeg' : 'assets/img/Harmoney%20soap%20bar.jpeg';
+  setPhoto(photoSource, `${name} soap bar`);
   fadeTimer = window.setTimeout(() => gallery.classList.remove('changing'), 200);
 }
 
