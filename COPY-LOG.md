@@ -1,11 +1,6 @@
-# Copy log
+YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éíã}¢Ö¥¢ëiºÙbë5ï»¿# Copy log
 
 Hero: â€œCool. Calm. Clean.â€ and â€œSoothe your skin and senses.â€ â€” client packaging copy; ampersand expanded for the PRD wording.
-Product: Harmony Exfoliating Soap; Lavender Exfoliating Soap â€” PRD product names. â€œPrice to be announcedâ€ â€” preview PRD.
-Taglines: â€œRelax. Refresh. Renew.â€; â€œPure Elegance. Everyday Freshness.â€ â€” PRD Appendix A.
-Benefits: â€œSupports a calm routine. Cleanses skin. Leaves a fresh feel.â€ â€” packaging copy.
-Directions: â€œWet skin, lather gently and rinse thoroughly.â€ â€” packaging copy.
-Story heading: â€œPatience, in everyday care.â€ â€” drafted UI heading.
-Story paragraph: Adapted from the questionnaireâ€™s Additional Information, â€œBrand Story & Philosophyâ€ and final paragraph; wording trimmed to fit this preview. It is client-provided story copy, not a new factual claim.
-Wholesale, navigation and interface labels â€” preview PRD-derived UI copy.
+Product: Harmony Exfoliating Soap; Lavender Exfoliating Soap â€” PRD pÛÍ-¢G§²ÚîÆ­yŞavigation and interface labels â€” preview PRD-derived UI copy.
 
+Theme control: Theme: System, Theme: Light, Theme: Dark â€” interface labels. System follows prefers-color-scheme; chosen mode is saved in localStorage.

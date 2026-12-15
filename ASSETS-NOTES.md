@@ -1,11 +1,7 @@
-# Assets notes
+YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éíãm¢Ö¥¢ëiºÙbë5ï»¿# Asset notes
 
-| File set | Treatment | Limit |
+| Asset | Treatment | Notes |
 |---|---|---|
-| harmony-bar / lavender-bar / exfoliating-bar | Tight crop to subject, mild autocontrast, resampled to 800 and 1200 px; exported AVIF q55, WebP q80, JPEG q82. | These are still the supplied photographs on their original backdrops. No background cutout, shadow replacement, shape alteration, or colour grading. Lavender source appears mauve against the lilac box; client confirmation needed. |
-| favicon.png | 1:1 crop of supplied logo crescent mark. | Interim raster favicon. |
-| Harmony soap box | Not used. | Source photo has stray object on right edge per PRD. |
-| Lavender soap box | Not used. | Low-resolution grey-backdrop source. |
+| Harmony soap bar | Product outline cut out, cropped, placed on flat ivory with a soft contact shadow; resized and exported at 800/1200 px in AVIF, WebP, and JPEGÛ½-¢G§²ÚîÆ­yÒpness are not confirmed. |
 
-All generated image derivatives are below 150 KB. The photos remain below the recommended quality ceiling; the page should be treated as a review draft until the client accepts these photographs or supplies replacements.
-
+Each exported product image is under 150 KB. Original photo files are excluded from the public repository. Font files are self-hosted; their OFL license texts are included in `assets/fonts/`.

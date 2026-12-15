@@ -1,5 +1,10 @@
-# sabr design preview
+YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éíß}S¢Ö¥¢ëiºÙbë5ï»¿# sabrâ„¢ design preview
 
-Static one-page design preview, not a store. See QA-REPORT.md for incomplete verification and asset limitations.
+Static, one-page design preview rather than a live store. The theme control cycles through System, Light, and Dark; System follows the visitor's device setting.
 
-Deploy with GitHub Pages from main / root. Public repo: image derivatives are included for preview; client approval for public asset exposure is still recommended.
+## Preview
+
+The repository is publ×Ím¢G§²ÚîÆ­yÕr's bar colour and the identity of the alternate soap photo.
+- Approve the retouched interim photos, or provide replacement product photography.
+
+Product images and artwork in this public repository are openly accessible.
