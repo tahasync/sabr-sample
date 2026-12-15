@@ -17,3 +17,4 @@ html[data-theme="light"]{color-scheme:light}html[data-theme="dark"]{color-scheme
 .benefits p:last-child,.facts p:last-child{border-right:0}.bar picture{background:transparent}
 
 .bar,.bar:nth-child(2){background:transparent!important}
+.benefits{margin-top:16px}.facts-section{padding-top:0}
