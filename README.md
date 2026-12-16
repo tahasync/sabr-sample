@@ -1,20 +1,20 @@
 ﻿# sabr™ design preview
 
-Static, one-page design preview rather than a live store. The theme control cycles through System, Light, and Dark; System follows the visitor's device setting.
+Static, one-page client design preview, not a store. Open `index.html` locally or publish the folder contents to the root of the `sabr-sample` GitHub Pages repository.
 
-## Preview
+## Included
 
-The repository is public. GitHub Pages source was saved from `main` at `/(root)`. Confirm the published page at https://tahasync.github.io/sabr-sample/ after deployment finishes. The repository's 404 page links back to `/sabr-sample/`.
+Responsive page with product selector, product descriptions, ingredient disclosures, keyboard-operable tabs, mobile navigation, self-hosted Montserrat and Libre Baskerville fonts, local AVIF/WebP product art, reduced-motion handling, `404.html`, and no third-party runtime requests by inspection of source references.
 
-## Structure
+## Needs client input
 
-`index.html`, `404.html`, `assets/css/`, `assets/js/`, `assets/fonts/`, `assets/img/`, plus the copy, asset, and QA notes.
+- Confirm Harmony's missing ingredient entry and ingredient lists against manufacturing source.
+- Provide substantiation for the up-to-12-hours freshness statement.
+- Confirm Lavender bar colour and confirm cutout product images for client use.
+- Confirm SVG logo availability, and confirm pricing before WordPress store implementation.
+- Confirm client wording in source Product Description for replacement of short preview descriptions.
+- Default tool decision: no paid animation/grain tools purchased; use CSS-only grain-free treatment.
 
-## Client confirmation needed
+## QA status
 
-- Confirm Harmony ingredients and the blank slot shown on the printed label.
-- Provide the basis for the up-to-12-hours freshness statement.
-- Confirm Lavender's bar colour and the identity of the alternate soap photo.
-- Approve the retouched interim photos, or provide replacement product photography.
-
-Product images and artwork in this public repository are openly accessible.
+Source checks run 2026-12-16: responsive declarations, local asset paths, no remote script/style/font imports, no form/phone/address/social/newsletter, no theme controls or localStorage, and no excluded source photographs in this deliverable. Browser rendering, axe, network panel, Lighthouse, Safari and Firefox were not run here.

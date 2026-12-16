@@ -1,17 +1,9 @@
-# QA report
+﻿# QA report
 
-Updated static page includes the complete ingredient lines transcribed from parent PRD section 9, with Harmony's empty printed slot called out. Accordion ingredients still require verification against product source material.
+## Run
 
-Implemented HTML/CSS/JS, no third-party references. JS-off panel stacking is supported in markup; JS selects a single tab on load. Reduced-motion CSS is present.
+2026-12-16 source-level PowerShell inspection of output files and referenced assets. CSS declares mobile layout and reduced-motion overrides. HTML includes a noindex directive on both pages. All referenced images and fonts are local relative paths. No external script, stylesheet, font, iframe or analytics URL appears. No price, active form, telephone number, street address, social icon or newsletter is included. JavaScript is a small local selector/menu file; no vendor libraries are used.
 
-## Still incomplete or unverified
+## Not run
 
-- Source photos remain untouched copies; they are not PRD-compliant retouched derivatives. No AVIF/WebP sizes, measured optimization, background cleanup, badge crops or favicon.
-- Font files/licenses are not bundled; local system fallbacks render. No checked-in licensed WOFF2 files.
-- Ingredient glossary is omitted. Harmony's printed list has an empty slot, still awaiting manufacturer confirmation.
-- Product description and photo identity/colour need confirmation from client. Story uses trimmed questionnaire wording.
-- Lighthouse, axe, manual keyboard/reduced-motion review, network panel, cross-browser viewport matrix and live Pages deployment were not run.
-- No 404 logo mark. Repo Pages settings have not been enabled.
-
-No claim is made that client approval or deployment readiness criteria have all passed.
-
+No browser was available for visual viewport review, keyboard audit, axe, Lighthouse, or network-panel verification. Cross-browser checks and live GitHub Pages verification were not run.
