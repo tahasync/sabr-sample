@@ -1,3 +1,5 @@
 ﻿# Asset notes
 
-Images carried over from the uploaded repository's processed exports: Harmony and Lavender bars at 800 and 1200 widths, AVIF and WebP. Originals were not copied into the deliverable. The source photos are not present in the output folder. Cutout fidelity has not been independently rechecked against source photos in this run. Logo and favicon PNG retained. Self-hosted font WOFF2 and bundled OFL texts retained.
+Harmony and Lavender product images now use transparent PNG cutouts exported from Canva's background-removal tool. Harmony export: 600 × 800 px. Lavender export: 1024 × 768 px. Alpha transparency was verified on both exports. Product hues and shape were not retouched. The original images are not committed.
+
+Brand logo and favicon PNG are retained. Self-hosted Libre Baskerville and Montserrat WOFF2 files and their OFL license texts are included. Other legacy WebP/AVIF files are unused by the current page.
